@@ -1,0 +1,32 @@
+[
+    {
+        "id" : 1, 
+        "name" : "Iphone 6",
+        "price" : 50000,
+        "size" : "m"
+    },
+    {
+        "id" : 2, 
+        "name" : "Iphone 7",
+        "price" : 80000,
+        "size" : "l"
+    },
+    {
+        "id" : 3, 
+        "name" : "Iphone 8",
+        "price" : 100000,
+        "size" : "s"
+    },
+    {
+        "id" : 4, 
+        "name" : "Iphone 9",
+        "price" : 120000,
+        "size" : "m"
+    },
+    {
+        "id" : 5, 
+        "name" : "Iphone 10",
+        "price" : 150000,
+        "size" : "l"
+    }
+]
